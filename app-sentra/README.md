@@ -28,3 +28,4 @@ Skrip menyiapkan virtual environment, memasang dependensi, menjalankan aplikasi 
 ## Catatan keamanan
 
 Berkas .env, log, dan folder .venv tidak disimpan di repository (lihat .gitignore).
+Pipeline dikelola dengan GitHub Actions.
